@@ -1,4 +1,4 @@
-# Compile-Time Hash Function for C, `identity.h`
+# Why Even This Exist?
 
 You might encounter a case where you just want to identify something by string, but after compiled it must become an integer. As illustration below.
 
@@ -12,3 +12,7 @@ You might encounter a case where you just want to identify something by string, 
 ```
 
 The implementation of this idea on plain C which executes in compilation time is nowhere found previously. So this is why the author created `identity.h`.
+
+# How to Start?
+
+First, get latest **Ready to Use** file at [releases](https://github.com/Thor-x86/identity.h/releases) page. Then, try one of the [examples](https://github.com/Thor-x86/identity.h/tree/release/examples).
