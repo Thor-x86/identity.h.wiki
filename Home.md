@@ -15,4 +15,4 @@ The implementation of this idea on plain C which executes in compilation time is
 
 # How to Start?
 
-First, get latest **Ready to Use** file at [releases](https://github.com/Thor-x86/identity.h/releases) page. Then, try one of the [examples](https://github.com/Thor-x86/identity.h/tree/release/examples).
+First, get the latest **identity-vx.xx.xx.tar.gz** file at [releases](https://github.com/Thor-x86/identity.h/releases) page, extract it. Then, copy entire `include` content to your project's `include` directory. If you have no idea what to do, try one of the [examples](https://github.com/Thor-x86/identity.h/tree/release/examples).
